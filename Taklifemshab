@@ -1,0 +1,9 @@
+import random as q
+girl=["ziba","zahra","setare"]
+boy=["ali","sobhan","mohammad"]
+days=" sunday monday tuesday 3ednesday thursday friday saturday".split()
+q.shuffle(boy)
+ok=list(zip(boy,girl))
+for boy,girl in ok:
+    day=q.choice(days)
+    print(f"{girl} and {boy} on {day}")
